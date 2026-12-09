@@ -23,7 +23,7 @@ server and shows a **DEV** badge. All of it lives in the Action Video Cloudflare
   no deploy. (Tutorial, daily puzzle, streaks, weekly ladder, over-days games, push, install prompt.)
 - **The website:** Cloudflare dashboard → Pages → lexterra-mp → Deployments → *Rollback* on an
   earlier deployment, or `git revert` on `main`.
-- **The server:** `npx wrangler rollback` (pick an earlier version), or redeploy the git tag
+- **The server:** `cfp rollback` (pick an earlier version), or redeploy the git tag
   `prod-v0.5.51` (the last release before the growth features).
 
 ## Project Structure
@@ -88,7 +88,7 @@ refuses to run against production. The dev admin password lives in `.dev-admin-p
 Login emails (magic links) are sent with Cloudflare Email Service via the `EMAIL` binding, from
 `noreply@lexterragame.com` — no API key needed.
 
-Secrets are managed with `npx wrangler secret put <NAME>` (add `--env dev` for dev):
+Secrets are managed with `cfp secret put <NAME>` (add `--env dev` for dev):
 - `ADMIN_PASSWORD` — password for `admin.html`. If unset, admin actions are refused.
 - `DAILY_SALT` — seeds the daily puzzle so future boards can't be previewed from the code.
 - `VAPID_PUBLIC_KEY` / `VAPID_PRIVATE_KEY` — signs push notifications.

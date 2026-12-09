@@ -6,8 +6,8 @@
   "author": "Chris Sandford",
   "scripts": {
     "dev": "wrangler dev",
-    "deploy": "wrangler deploy",
-    "deploy:dev": "wrangler deploy --env dev",
+    "deploy": "cfp deploy",
+    "deploy:dev": "cfp deploy --env dev",
     "test:bots": "node test/bots.mjs",
     "test:botsim": "node test/botsim.mjs"
   },
