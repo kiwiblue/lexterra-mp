@@ -1,17 +1,36 @@
 {
-  "name": "Lexterra — Multiplayer Word Game",
+  "name": "Lexterra — Word Games",
   "short_name": "Lexterra",
-  "description": "Place letters, spell words, claim territory. Play friends live or over days, and solve the daily puzzle.",
+  "description": "A free word game: a new daily puzzle, live and over-days games with friends, and endless solo boards.",
   "start_url": "/?source=app",
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#0f172a",
-  "theme_color": "#0f172a",
-  "categories": ["games", "education", "entertainment"],
+  "background_color": "#F7F5F0",
+  "theme_color": "#F7F5F0",
+  "categories": [
+    "games",
+    "education",
+    "entertainment"
+  ],
   "icons": [
-    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }

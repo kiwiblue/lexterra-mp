@@ -1,0 +1,6 @@
+# Lexterra — https://lexterragame.com
+User-agent: *
+Allow: /
+Disallow: /admin
+
+Sitemap: https://lexterragame.com/sitemap.xml

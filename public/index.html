@@ -4,32 +4,64 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Lexterra — Real-Time Multiplayer Word Game</title>
-  <meta name="description" content="Place letters, spell words, claim territory. Challenge friends to a real-time word battle — no sign-up needed. Play free at lexterragame.com.">
-  <meta name="keywords" content="word game, multiplayer word game, online word game, real-time word game, board game, spelling game, lexterra">
+  <title>Lexterra — Free Word Game: Daily Puzzle & Multiplayer</title>
+  <meta name="description" content="Free word game in your browser: a new daily puzzle, live or over-days games with friends, and endless solo boards with bots that adapt to you. No sign-up.">
   <link rel="canonical" href="https://lexterragame.com/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
 
-  <!-- Open Graph (Facebook, LinkedIn, etc.) -->
+  <!-- Open Graph (Facebook, LinkedIn, WhatsApp, iMessage, Discord…) -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Lexterra">
+  <meta property="og:locale" content="en_AU">
   <meta property="og:url" content="https://lexterragame.com/">
-  <meta property="og:title" content="Lexterra — Real-Time Multiplayer Word Game">
-  <meta property="og:description" content="Place letters, spell words, claim territory. Challenge friends to a real-time word battle — no sign-up needed.">
-  <!-- og:image should be a 1200×630px image uploaded to your public folder -->
+  <meta property="og:title" content="Lexterra — spell words, claim the board">
+  <meta property="og:description" content="A new daily word puzzle, games with friends live or over days, and endless solo play. Free, no sign-up — play in your browser.">
   <meta property="og:image" content="https://lexterragame.com/og-image.png">
+  <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Lexterra — multiplayer word board game">
+  <meta property="og:image:alt" content="The Lexterra logo next to a word game board spelling LEX, WORDS and PZAZZ">
 
-  <!-- Twitter / X Card -->
+  <!-- X / Twitter -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Lexterra — Real-Time Multiplayer Word Game">
-  <meta name="twitter:description" content="Place letters, spell words, claim territory. Challenge friends to a real-time word battle — no sign-up needed.">
+  <meta name="twitter:title" content="Lexterra — spell words, claim the board">
+  <meta name="twitter:description" content="A new daily word puzzle, games with friends live or over days, and endless solo play. Free, no sign-up.">
   <meta name="twitter:image" content="https://lexterragame.com/og-image.png">
+  <meta name="twitter:image:alt" content="The Lexterra logo next to a word game board spelling LEX, WORDS and PZAZZ">
+
+  <!-- What search engines should understand this page to be -->
+  <script type="application/ld+json">
+  [{
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Lexterra",
+    "alternateName": "Lexterra Word Game",
+    "url": "https://lexterragame.com/"
+  }, {
+    "@context": "https://schema.org",
+    "@type": "VideoGame",
+    "name": "Lexterra",
+    "url": "https://lexterragame.com/",
+    "image": "https://lexterragame.com/og-image.png",
+    "description": "A free word game played in the browser. Place one letter a turn, spell words across, down or diagonally, and claim the board. Includes a daily puzzle, live and over-days multiplayer, and endless solo play against adaptive bots.",
+    "genre": ["Word game", "Puzzle game", "Board game"],
+    "gamePlatform": "Web browser",
+    "applicationCategory": "GameApplication",
+    "operatingSystem": "Any (web browser)",
+    "playMode": ["SinglePlayer", "MultiPlayer"],
+    "numberOfPlayers": { "@type": "QuantitativeValue", "minValue": 1, "maxValue": 4 },
+    "inLanguage": "en",
+    "isAccessibleForFree": true,
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "AUD" },
+    "author": { "@type": "Person", "name": "Chris Sandford" }
+  }]
+  </script>
 
   <!-- Installable app (PWA) -->
   <link rel="manifest" href="/manifest.webmanifest">
   <meta name="theme-color" content="#F7F5F0">
+  <link rel="icon" type="image/png" sizes="48x48" href="/icons/icon-48.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/icons/icon-32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png">
   <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -296,6 +328,12 @@
     .card.code-row { justify-content: center; }
     #room-code-input { max-width: 260px; font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.25em; font-weight: 600; text-align: center; height: 44px; flex: 1; min-width: 0; padding: 0 8px; }
     .code-row .btn { flex-shrink: 0; min-height: 44px; }
+
+    .about-blurb { padding: 8px 4px 0; color: var(--muted); }
+    .about-blurb h2 { font-family: var(--font-display); font-size: 1rem; font-weight: 600; color: var(--text-2); margin-bottom: 4px; }
+    .about-blurb p { font-size: 0.875rem; line-height: 1.6; }
+    .about-blurb .btn { padding-left: 0; margin-top: 2px; }
+    #tab-play > .about-blurb { grid-column: 1 / -1; }
 
     /* Lists */
     .list { display: flex; flex-direction: column; }
@@ -609,6 +647,12 @@
       <p class="hc-sub" id="install-text">Install Lexterra on your home screen for one-tap play and turn notifications.</p>
       <button class="btn btn-primary" id="install-btn" onclick="installApp()">Install</button>
     </div>
+
+    <div class="about-blurb">
+      <h2>What is Lexterra?</h2>
+      <p>Lexterra is a free word game you play in your browser. Each turn you place one letter, then spell words across, down or diagonally to claim the board. Try the daily puzzle — the same board for everyone — play friends live or over days, or take on bots that adapt to your skill. No sign-up needed.</p>
+      <button class="btn btn-ghost btn-sm" onclick="openTutorialScreen()">How to play →</button>
+    </div>
   </section>
 
   <!-- ═══ GAMES ═══ -->
@@ -747,7 +791,7 @@
     </div>
 
     <div id="site-footer">
-      © <span id="footer-year"></span> <a href="https://buymeacoffee.com/chrissandford" target="_blank" rel="noopener" style="text-decoration:none">Chris Sandford</a> · v0.9.2<br>
+      © <span id="footer-year"></span> <a href="https://buymeacoffee.com/chrissandford" target="_blank" rel="noopener" style="text-decoration:none">Chris Sandford</a> · v0.9.3<br>
       <a href="https://kiwiblue.github.io/lexterra/" target="_blank" rel="noopener">Play offline version</a> · <span id="footer-online">0 players online</span>
     </div>
   </section>
